@@ -1,0 +1,312 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bishaat — Marketing Tools for Local Businesses</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <meta name="description" content="Bishaat — Drag & drop marketing tools: graphics, video ads, voice ads. Built for Bengali small businesses." />
+  <style>
+    :root{
+      --bg:#0b0b0b;            /* main black */
+      --card:#0f0f0f;          /* slightly lighter */
+      --muted:#9aa3a8;
+      --accent:#00c2a8;       /* bright teal accent */
+      --glass: rgba(255,255,255,0.04);
+      --radius:16px;
+      --max-width:1120px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,var(--bg), #070707 120%);
+      color:#e6eef0;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:32px 20px;
+    }
+    .container{max-width:var(--max-width);margin:0 auto}
+    header{display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:46px;height:46px;border-radius:10px;background:linear-gradient(135deg,var(--accent), #7be2d3);display:flex;align-items:center;justify-content:center;font-weight:800;color:#031;box-shadow:0 6px 20px rgba(0,0,0,0.6)}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    .cta{background:var(--accent);color:#031;padding:10px 14px;border-radius:10px;font-weight:700;text-decoration:none}
+    /* hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center;margin-top:36px}
+    .hero h1{font-size:40px;margin:0 0 12px}
+    .hero p{color:var(--muted);margin:0 0 20px}
+    .hero-illustration{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:22px;border-radius:18px;border:1px solid rgba(255,255,255,0.03)}
+    .card{background:var(--card);padding:18px;border-radius:14px;border:1px solid rgba(255,255,255,0.03)}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+    .feature{background:var(--glass);padding:18px;border-radius:12px}
+    .feature h3{margin:10px 0 6px}
+    /* pricing */
+    .pricing{margin-top:42px}
+    .pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .price-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:20px;border-radius:14px;border:1px solid rgba(255,255,255,0.03)}
+    .price{font-size:28px;font-weight:800}/* testimonials */
+.testimonials{margin-top:42px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.testimonial{padding:18px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);border:1px solid rgba(255,255,255,0.02)}
+
+footer{margin-top:48px;color:var(--muted);padding-top:28px;border-top:1px solid rgba(255,255,255,0.02)}
+
+/* small screens */
+@media (max-width:940px){
+  .hero{grid-template-columns:1fr;}
+  .features{grid-template-columns:repeat(2,1fr)}
+  .pricing-grid{grid-template-columns:1fr}
+  .testimonials{grid-template-columns:1fr}
+  nav{display:none}
+  .mobile-menu-btn{display:inline-flex}
+}
+@media (max-width:520px){
+  .features{grid-template-columns:1fr}
+}
+
+/* tiny helpers */
+.muted{color:var(--muted)}
+.pill{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:999px;font-weight:700}
+.flex{display:flex;gap:12px;align-items:center}
+.input{background:transparent;border:1px solid rgba(255,255,255,0.04);padding:10px;border-radius:10px;color:inherit}
+.toggle{display:inline-flex;background:rgba(255,255,255,0.03);padding:6px;border-radius:999px}
+
+/* accessibility */
+a:focus{outline:3px solid rgba(0,194,168,0.18);outline-offset:3px}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">B</div>
+        <div>
+          <div style="font-weight:800">Bishaat</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:2px">Marketing tools for Bengali businesses</div>
+        </div>
+      </div><nav aria-label="Main navigation">
+    <a href="#features">Features</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#testimonials">Customers</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div style="display:flex;gap:12px;align-items:center">
+    <a class="pill" href="#">Sign in</a>
+    <a class="cta" href="#signup">Get started</a>
+    <button class="mobile-menu-btn" aria-expanded="false" style="display:none;background:transparent;border:1px solid rgba(255,255,255,0.04);padding:8px;border-radius:8px;color:var(--muted)" onclick="toggleMobileMenu(event)">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <div style="display:flex;gap:10px;align-items:center"><span class="pill">All-in-one</span><span class="muted" style="font-size:13px">Drag & drop • Bengali UI • Hyperlocal templates</span></div>
+      <h1>Build stunning ads, faster.<br><span style="color:var(--accent)">Graphics • Video • Voice</span> — for local shops.</h1>
+      <p class="muted">Bishaat helps small businesses create professional marketing materials in minutes. No design skills required — templates, voiceovers, and instant export to WhatsApp & Facebook.</p>
+      <div style="display:flex;gap:12px;margin-top:18px;flex-wrap:wrap">
+        <a class="cta" href="#signup">Start free trial</a>
+        <a class="pill" href="#features">See templates</a>
+      </div>
+
+      <div style="margin-top:24px;display:flex;gap:12px;align-items:center">
+        <div style="display:flex;align-items:center;gap:8px">
+          <div style="width:48px;height:48px;border-radius:12px;background:linear-gradient(90deg,var(--accent), #58e2cc);display:flex;align-items:center;justify-content:center;font-weight:800;color:#031">✓</div>
+          <div>
+            <div style="font-weight:700">Instant social creatives</div>
+            <div class="muted" style="font-size:13px">Templates sized for WhatsApp & FB</div>
+          </div>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:8px">
+          <div style="width:48px;height:48px;border-radius:12px;background:linear-gradient(90deg,#7b6bff,#d68bff);display:flex;align-items:center;justify-content:center;font-weight:800;color:#031">A</div>
+          <div>
+            <div style="font-weight:700">Auto-voiceover (Bengali)</div>
+            <div class="muted" style="font-size:13px">Text-to-speech tuned for local accents</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <aside class="hero-illustration card" aria-hidden="true">
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <div style="font-weight:700">Your template gallery</div>
+          <div class="muted" style="font-size:13px">Preview</div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+          <div style="height:120px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.04));display:flex;align-items:center;justify-content:center">Poster</div>
+          <div style="height:120px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.04));display:flex;align-items:center;justify-content:center">Story</div>
+          <div style="height:120px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.04));display:flex;align-items:center;justify-content:center">FB Ad</div>
+          <div style="height:120px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.04));display:flex;align-items:center;justify-content:center">Voice</div>
+        </div>
+        <div style="display:flex;gap:10px;justify-content:space-between;align-items:center">
+          <div class="muted" style="font-size:13px">Export to WhatsApp</div>
+          <div style="display:flex;gap:8px"><button class="pill">Preview</button><button class="cta">Use template</button></div>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <section id="features">
+    <h2 style="margin-top:46px">Features</h2>
+    <p class="muted">Everything you need to create, publish and track local marketing campaigns.</p>
+
+    <div class="features">
+      <div class="feature card">
+        <div style="font-size:20px;font-weight:800">Drag & drop editor</div>
+        <div class="muted" style="margin-top:8px">Templates for tea shops, salons, repair shops and more — edit text, images, and colors with a simple editor.</div>
+      </div>
+      <div class="feature card">
+        <div style="font-size:20px;font-weight:800">Auto voiceovers</div>
+        <div class="muted" style="margin-top:8px">Generate Bengali voiceovers with adjustable tone and speed. Ready for short videos.</div>
+      </div>
+      <div class="feature card">
+        <div style="font-size:20px;font-weight:800">Video & GIF exports</div>
+        <div class="muted" style="margin-top:8px">Export MP4 or GIF sized for stories and reels. Easy share to social platforms.</div>
+      </div>
+    </div>
+
+  </section>
+
+  <section id="pricing" class="pricing">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <div>
+        <h2>Pricing</h2>
+        <p class="muted">Simple pricing for individuals and teams. Pay monthly or save with annual billing.</p>
+      </div>
+      <div class="toggle" role="tablist" aria-label="Billing toggle" style="align-items:center">
+        <div style="font-size:13px;margin-right:8px;color:var(--muted)">Monthly</div>
+        <label style="position:relative">
+          <input id="billing" type="checkbox" style="appearance:none;width:44px;height:22px;border-radius:20px;background:rgba(0,0,0,0.2);border:1px solid rgba(255,255,255,0.04);cursor:pointer" onchange="toggleBilling()">
+        </label>
+        <div style="font-size:13px;margin-left:8px;color:var(--muted)">Yearly</div>
+      </div>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="price-card card">
+        <div style="display:flex;justify-content:space-between;align-items:center"><div style="font-weight:800">Starter</div><div class="muted">Best for solo sellers</div></div>
+        <div style="margin-top:12px"><div class="price" data-month="9" data-year="90">$9</div><div class="muted" style="font-size:13px">/month</div></div>
+        <ul class="muted" style="margin-top:12px;padding-left:18px">
+          <li>10 templates / month</li>
+          <li>Basic voiceovers</li>
+          <li>Export to social</li>
+        </ul>
+        <div style="margin-top:14px"><a class="cta" href="#signup">Start free</a></div>
+      </div>
+
+      <div class="price-card card">
+        <div style="display:flex;justify-content:space-between;align-items:center"><div style="font-weight:800">Pro</div><div class="pill">Popular</div></div>
+        <div style="margin-top:12px"><div class="price" data-month="29" data-year="290">$29</div><div class="muted" style="font-size:13px">/month</div></div>
+        <ul class="muted" style="margin-top:12px;padding-left:18px">
+          <li>Unlimited templates</li>
+          <li>Advanced voiceovers</li>
+          <li>Team seats</li>
+        </ul>
+        <div style="margin-top:14px"><a class="cta" href="#signup">Try Pro</a></div>
+      </div>
+
+      <div class="price-card card">
+        <div style="display:flex;justify-content:space-between;align-items:center"><div style="font-weight:800">Agency</div><div class="muted">For resellers</div></div>
+        <div style="margin-top:12px"><div class="price" data-month="99" data-year="990">$99</div><div class="muted" style="font-size:13px">/month</div></div>
+        <ul class="muted" style="margin-top:12px;padding-left:18px">
+          <li>White-label exports</li>
+          <li>Priority support</li>
+          <li>Dedicated account manager</li>
+        </ul>
+        <div style="margin-top:14px"><a class="cta" href="#contact">Contact sales</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials">
+    <h2 style="margin-top:36px">What customers say</h2>
+    <div class="testimonials">
+      <div class="testimonial">
+        <div style="font-weight:800">সবচেয়ে সহজ!</div>
+        <div class="muted" style="margin-top:8px">"আমি Bishaat দিয়ে ১০ মিনিটে আমার দোকানের জন্য FB অ্যাড বানাতে পেরেছি।"</div>
+        <div class="muted" style="font-size:13px;margin-top:10px">— রাবেয়া, কাপড়ের দোকান</div>
+      </div>
+      <div class="testimonial">
+        <div style="font-weight:800">ভয়েস খুব ভালো</div>
+        <div class="muted" style="margin-top:8px">"বাংলা টোনটি খুব টিউন করা — গ্রাহকরা বুঝেই যায়।"</div>
+        <div class="muted" style="font-size:13px;margin-top:10px">— হানিফ, রেস্টুরেন্ট</div>
+      </div>
+      <div class="testimonial">
+        <div style="font-weight:800">সহজ শেয়ার</div>
+        <div class="muted" style="margin-top:8px">"WhatsApp এ শেয়ার করা একদম সরল।"</div>
+        <div class="muted" style="font-size:13px;margin-top:10px">— মিনা, বেকারী</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 style="margin-top:36px">Get started with Bishaat</h2>
+    <p class="muted">Free 14-day trial. No credit card required.</p>
+    <form style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px" onsubmit="event.preventDefault();alert('Thanks! We\'ll reach out soon.')">
+      <input class="input" placeholder="Full name" required>
+      <input class="input" placeholder="Email" type="email" required>
+      <input class="input" placeholder="Business name (optional)">
+      <button class="cta" type="submit">Start trial</button>
+    </form>
+  </section>
+
+</main>
+
+<footer>
+  <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap">
+    <div>
+      <div style="font-weight:800">Bishaat</div>
+      <div class="muted" style="margin-top:8px">Built for small Bengali businesses. Create, export, and share marketing materials in minutes.</div>
+    </div>
+    <div style="display:flex;gap:28px">
+      <div>
+        <div style="font-weight:700">Product</div>
+        <div class="muted" style="margin-top:8px">Features<br>Pricing<br>Templates</div>
+      </div>
+      <div>
+        <div style="font-weight:700">Company</div>
+        <div class="muted" style="margin-top:8px">About<br>Careers<br>Contact</div>
+      </div>
+    </div>
+  </div>
+  <div style="margin-top:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+    <div class="muted">© "Bishaat" — All rights reserved</div>
+    <div class="muted">Made with ❤️ in West Bengal</div>
+  </div>
+</footer>
+
+  </div>  <script>
+    function toggleMobileMenu(e){
+      const btn = e.currentTarget;
+      const nav = document.querySelector('nav');
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', !expanded);
+      if(!expanded){
+        nav.style.display = 'flex';
+        nav.style.position='absolute';nav.style.right='20px';nav.style.top='80px';nav.style.flexDirection='column';nav.style.background='var(--card)';nav.style.padding='12px';nav.style.borderRadius='12px';
+      } else {
+        nav.style.display='none';
+      }
+    }
+
+    function toggleBilling(){
+      const yearly = document.getElementById('billing').checked;
+      document.querySelectorAll('.price').forEach(el=>{
+        const month = el.getAttribute('data-month');
+        const year = el.getAttribute('data-year');
+        el.textContent = yearly ? ('$'+year) : ('$'+month);
+      });
+    }
+  </script></body>
+</html>
